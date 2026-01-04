@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nama Anda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>MyPortfolio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#profile" class="nav-link">Profile</a></li>
+                <li><a href="#projects" class="nav-link">Karya & Project</a></li>
+                <li><a href="#media" class="nav-link">Media</a></li>
+                <li><a href="#info" class="nav-link">Informasi</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Selamat Datang di Portfolio Saya</h1>
+            <p class="hero-subtitle">Saya adalah seorang Web Developer & Designer</p>
+            <a href="#profile" class="btn-primary">Lihat Profile</a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="section">
+        <div class="container">
+            <h2 class="section-title">Profile Saya</h2>
+            
+            <!-- Data Diri -->
+            <div class="profile-card">
+                <div class="profile-header">
+                    <div class="profile-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Nama Lengkap Anda</h3>
+                        <p><strong>NIM:</strong> 2100016XXX</p>
+                        <p><strong>Kelas:</strong> SI-XX-XX</p>
+                        <p><strong>Program Studi:</strong> Sistem Informasi</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Keahlian -->
+            <div class="profile-section">
+                <h3><i class="fas fa-code"></i> Keahlian & Minat</h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-html5"></i>
+                        <h4>HTML5</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt"></i>
+                        <h4>CSS3</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js"></i>
+                        <h4>JavaScript</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react"></i>
+                        <h4>React</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pengalaman Kerja -->
+            <div class="profile-section">
+                <h3><i class="fas fa-briefcase"></i> Pengalaman Kerja</h3>
+                <div class="experience-list">
+                    <div class="experience-item">
+                        <div class="exp-date">2023 - Sekarang</div>
+                        <div class="exp-content">
+                            <h4>Freelance Web Developer</h4>
+                            <p>Mengerjakan berbagai project web development untuk klien</p>
+                        </div>
+                    </div>
+                    <div class="experience-item">
+                        <div class="exp-date">2022 - 2023</div>
+                        <div class="exp-content">
+                            <h4>Junior Developer</h4>
+                            <p>Membantu pengembangan aplikasi web di perusahaan startup</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pendidikan -->
+            <div class="profile-section">
+                <h3><i class="fas fa-graduation-cap"></i> Pendidikan</h3>
+                <div class="education-list">
+                    <div class="education-item">
+                        <div class="edu-year">2022 - Sekarang</div>
+                        <div class="edu-content">
+                            <h4>Universitas Pamulang</h4>
+                            <p>S1 Sistem Informasi</p>
+                        </div>
+                    </div>
+                    <div class="education-item">
+                        <div class="edu-year">2019 - 2022</div>
+                        <div class="edu-content">
+                            <h4>SMA Negeri XX</h4>
+                            <p>IPA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kontak Profile -->
+            <div class="profile-section">
+                <h3><i class="fas fa-address-card"></i> Informasi Kontak</h3>
+                <div class="contact-info-grid">
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>email@example.com</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+62 812-3456-7890</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Tangerang Selatan, Indonesia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Karya & Project</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Website E-Commerce</h3>
+                        <p>Platform jual beli online dengan fitur lengkap</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="btn-secondary">Lihat Detail</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>Website portfolio personal dengan design modern</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="#" class="btn-secondary">Lihat Detail</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Dashboard Analytics</h3>
+                        <p>Dashboard untuk monitoring data dan statistik</p>
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <a href="#" class="btn-secondary">Lihat Detail</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="section">
+        <div class="container">
+            <h2 class="section-title">Media</h2>
+            
+            <!-- Video -->
+            <div class="media-section">
+                <h3><i class="fas fa-video"></i> Video</h3>
+                <div class="video-container">
+                    <video controls>
+                        <source src="assets/videos/sample.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung video player.
+                    </video>
+                </div>
+            </div>
+
+            <!-- Audio -->
+            <div class="media-section">
+                <h3><i class="fas fa-music"></i> Audio</h3>
+                <div class="audio-container">
+                    <audio controls>
+                        <source src="assets/audio/sample.mp3" type="audio/mpeg">
+                        Browser Anda tidak mendukung audio player.
+                    </audio>
+                </div>
+            </div>
+
+            <!-- Gambar -->
+            <div class="media-section">
+                <h3><i class="fas fa-images"></i> Galeri Gambar</h3>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <i class="fas fa-image"></i>
+                        <p>Gambar 1</p>
+                    </div>
+                    <div class="gallery-item">
+                        <i class="fas fa-image"></i>
+                        <p>Gambar 2</p>
+                    </div>
+                    <div class="gallery-item">
+                        <i class="fas fa-image"></i>
+                        <p>Gambar 3</p>
+                    </div>
+                    <div class="gallery-item">
+                        <i class="fas fa-image"></i>
+                        <p>Gambar 4</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dokumen -->
+            <div class="media-section">
+                <h3><i class="fas fa-file-pdf"></i> Dokumen</h3>
+                <div class="document-list">
+                    <div class="document-item">
+                        <i class="fas fa-file-pdf"></i>
+                        <div class="doc-info">
+                            <h4>CV - Nama Anda.pdf</h4>
+                            <p>Curriculum Vitae</p>
+                        </div>
+                        <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                    </div>
+                    <div class="document-item">
+                        <i class="fas fa-file-pdf"></i>
+                        <div class="doc-info">
+                            <h4>Portofolio.pdf</h4>
+                            <p>Kumpulan Project</p>
+                        </div>
+                        <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section id="info" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Informasi</h2>
+            
+            <!-- Layanan -->
+            <div class="info-section">
+                <h3><i class="fas fa-tag"></i> Paket Layanan</h3>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h4>Basic</h4>
+                        <div class="price">Rp 1.000.000</div>
+                        <ul class="features">
+                            <li><i class="fas fa-check"></i> Website Sederhana</li>
+                            <li><i class="fas fa-check"></i> 3 Halaman</li>
+                            <li><i class="fas fa-check"></i> Responsive Design</li>
+                            <li><i class="fas fa-check"></i> 1x Revisi</li>
+                        </ul>
+                        <a href="#contact" class="btn-primary">Pesan Sekarang</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="badge">Popular</div>
+                        <h4>Professional</h4>
+                        <div class="price">Rp 3.000.000</div>
+                        <ul class="features">
+                            <li><i class="fas fa-check"></i> Website Dinamis</li>
+                            <li><i class="fas fa-check"></i> 10 Halaman</li>
+                            <li><i class="fas fa-check"></i> Responsive Design</li>
+                            <li><i class="fas fa-check"></i> 3x Revisi</li>
+                            <li><i class="fas fa-check"></i> SEO Optimization</li>
+                        </ul>
+                        <a href="#contact" class="btn-primary">Pesan Sekarang</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h4>Enterprise</h4>
+                        <div class="price">Rp 7.000.000</div>
+                        <ul class="features">
+                            <li><i class="fas fa-check"></i> Web Application</li>
+                            <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                            <li><i class="fas fa-check"></i> Custom Features</li>
+                            <li><i class="fas fa-check"></i> Unlimited Revisi</li>
+                            <li><i class="fas fa-check"></i> Maintenance 6 Bulan</li>
+                        </ul>
+                        <a href="#contact" class="btn-primary">Pesan Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistik -->
+            <div class="info-section">
+                <h3><i class="fas fa-chart-bar"></i> Statistik</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-project-diagram"></i>
+                        <div class="stat-number" data-target="50">0</div>
+                        <p>Proyek Selesai</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <div class="stat-number" data-target="35">0</div>
+                        <p>Klien Puas</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div class="stat-number" data-target="3">0</div>
+                        <p>Tahun Pengalaman</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-star"></i>
+                        <div class="stat-number" data-target="98">0</div>
+                        <p>% Kepuasan</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="info-section">
+                <h3><i class="fas fa-history"></i> Timeline Perkembangan</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>2025 - Sekarang</h4>
+                            <p>Fokus pada pengembangan aplikasi web modern menggunakan framework terkini</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>2024</h4>
+                            <p>Menyelesaikan 20+ project web development untuk berbagai klien</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>2023</h4>
+                            <p>Memulai karir sebagai freelance web developer</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>2022</h4>
+                            <p>Mulai belajar web development secara intensif</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ -->
+            <div class="info-section">
+                <h3><i class="fas fa-question-circle"></i> Pertanyaan Umum</h3>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Berapa lama waktu pengerjaan website?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Waktu pengerjaan tergantung kompleksitas project, biasanya 1-4 minggu untuk website standar.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Apakah ada garansi revisi?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ya, setiap paket sudah termasuk revisi sesuai dengan ketentuan yang dipilih.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Apakah website yang dibuat responsive?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ya, semua website yang kami buat sudah responsive dan mobile-friendly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            
+            <div class="contact-grid">
+                <!-- Informasi Kontak -->
+                <div class="contact-info-section">
+                    <h3><i class="fas fa-info-circle"></i> Informasi Kontak</h3>
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>email@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>+62 812-3456-7890</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Tangerang Selatan, Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Jam Kerja</h4>
+                                <p>Senin - Jumat: 09:00 - 17:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Media Sosial -->
+                    <div class="social-media">
+                        <h3><i class="fas fa-share-alt"></i> Media Sosial</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link linkedin"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link facebook"><i class="fab fa-facebook"></i></a>
+                            <a href="#" class="social-link github"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Kontak -->
+                <div class="contact-form-section">
+                    <h3><i class="fas fa-paper-plane"></i> Kirim Pesan</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subjek</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Maps -->
+            <div class="map-section">
+                <h3><i class="fas fa-map"></i> Lokasi</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.3076642856814!2d106.6982274!3d-6.3420894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e55c8024d32f%3A0x8a9e2f3e8ffc3d0f!2sUniversitas%20Pamulang!5e0!3m2!1sen!2sid!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- FAQ di Kontak -->
+            <div class="contact-faq">
+                <h3><i class="fas fa-question-circle"></i> Pertanyaan Umum</h3>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Bagaimana cara memesan layanan?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Anda dapat menghubungi kami melalui form di atas atau langsung via email/telepon.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Apakah konsultasi pertama gratis?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ya, konsultasi awal untuk membahas kebutuhan project Anda gratis.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Portfolio - Nama Anda. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
